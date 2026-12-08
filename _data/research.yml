@@ -9,6 +9,13 @@
          
 - name: Journals
   papers:
+    - name: 'Pseudobulk with proper offsets has the same statistical properties as generalized linear mixed models in single-cell case-control studies'
+      journal: Bioinformatics, in press
+      fauthor: Hanshin Lee 
+      author: Hanbin Lee, Buhm Han, Minwoo Kim
+      year: 2024
+      doi:
+
     - name: 'Parameterizing the genetic architecture under stabilizing selection'
       journal: Genetics
       fauthor: Hanbin Lee
