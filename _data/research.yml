@@ -9,10 +9,10 @@
          
 - name: Journals
   papers:
-    - name: 'Pseudobulk with proper offsets has the same statistical properties as generalized linear mixed models in single-cell case-control studies'
+    - name: 'Condition assignment determines the appropriate differential gene expression test in single-cell RNA sequencing studies'
       journal: Bioinformatics, in press
       fauthor: Hanshin Lee 
-      author: Hanbin Lee, Buhm Han, Minwoo Kim
+      author: Hanbin Lee, Buhm Han, and Minwoo Kim
       year: 2024
       doi:
 
