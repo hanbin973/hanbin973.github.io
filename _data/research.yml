@@ -16,6 +16,13 @@
       year: 2026
       doi:
 
+    - name: 'Population-scale Ancestral Recombination Graphs with tskit 1.0'
+      journal: Nature Methods 
+      fauthor: Ben Jeffery, Yan Wong, Kevin Thornton, Georgia Tsambos 
+      author: et al.
+      year: 2026
+      doi: https://dx.doi.org/10.1038/s41592-026-03325-1
+
     - name: 'Parameterizing the genetic architecture under stabilizing selection'
       journal: Genetics
       fauthor: Hanbin Lee
