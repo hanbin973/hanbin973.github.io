@@ -14,7 +14,7 @@
       fauthor: Hanshin Lee 
       author: Hanbin Lee, Buhm Han, and Minwoo Kim
       year: 2026
-      doi:
+      doi: https://doi.org/10.1093/bioinformatics/btag927
 
     - name: 'Population-scale Ancestral Recombination Graphs with tskit 1.0'
       journal: Nature Methods 
