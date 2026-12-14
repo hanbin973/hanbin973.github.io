@@ -10,7 +10,7 @@
 - name: Journals
   papers:
     - name: 'Condition assignment determines the appropriate differential gene expression test in single-cell RNA sequencing studies'
-      journal: Bioinformatics, in press
+      journal: Bioinformatics
       fauthor: Hanshin Lee 
       author: Hanbin Lee, Buhm Han, and Minwoo Kim
       year: 2026
