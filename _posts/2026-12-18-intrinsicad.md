@@ -19,11 +19,11 @@ Assuming that the readers are familiar with diffgeo terms like pullback and push
 Let's consider a loss function $L:\mathbb{R}^d \rightarrow \mathbb{R}$.
 One could consider an abstract manifold $M$ instead of $\mathbb{R}^d$ and it does not complicate the logic any further except for the non-Euclidean metric and the associated musical isomorphism when converting to coordinates.
 I simply chose $M=\mathbb{R}^d$ to keep our footing on the usual neural network optimization task.
-Also it takes fewer latex command to write $M$ instead of $\mathbb{R}^d$.
+Also it takes fewer latex commands to write $M$ instead of $\mathbb{R}^d$.
 The usual gradient can be thought of as the coordinates of the pushforward $dL:T_pM \rightarrow \mathbb{R}$.
 In other words, $dL$ holds all the information of the gradient (up to isomorphism).
 
-In neural networks, the loss function appears as a composition of many layers.
+In neural networks, the loss function appears as a composition of many layers
 $$
 L = f_n \circ \cdots \circ f_1 \circ \mathrm{id}.
 $$
@@ -62,3 +62,5 @@ Initializing to $1$ at the beginning of reverse mode AD amounts to applying $f_1
 
 So it turns out that forward and reverse mode ADs are the same computation evaluated in _dual_ ways, 
 something a lot of people would have expected and also has been known for a long time.
+An exercise I leave it to the readers that can be helpful is writing the points on which the pushforward and pullback maps are evaluated.
+This clarifies why reverse mode evaluation initially requires the forward pass.
