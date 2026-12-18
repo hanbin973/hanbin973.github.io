@@ -8,6 +8,7 @@ One may have encountered terms like _pullback_ and _pushforward_ in `jax`'s [The
 These are jargons from differential geometry which I learned in grad school from the wonderful [Alenjandro Uribe](https://lsa.umich.edu/math/people/faculty/uribe.html).
 For those in UM, I strongly recommend taking MATH591 when he's teaching the course.
 He's definitely one of the best teachers I've met in my many years of schooling of at least 25 years of taking classes since kindergarden.
+
 Anyway, I did not take freshmen calculus nor gone through grueling physics/engineering courses with heavy calculus, so always found it hard to follow the standard presentation of automatic differentiation.
 In particular, reverse mode AD was very difficult to comprehend and its relationship to the forward mode AD was even more obscure.
 People often say AD and backprops are merely chain rules but it helped very little in writing actual codes in `jax`.
