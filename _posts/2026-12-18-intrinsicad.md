@@ -55,9 +55,9 @@ and behold
 $$
 dL = f_1^* f_2^* \cdots f_n^* (\mathrm{id})
 $$
-which evaluates from $f_n^*$ to $f_1^*$.
+which evaluates from $f_n^* $ to $f_1^* $.
 This is precisely the order of reverse mode AD.
-Initializing to $1$ at the beginning of reverse mode AD amounts to applying $f_1^* \cdots f_n^*$ to $\mathrm{id}$.
+Initializing to $1$ at the beginning of reverse mode AD amounts to applying $f_1^* \cdots f_n^* $ to $\mathrm{id}$.
 
 So it turns out that forward and reverse mode ADs are the same computation evaluated in _dual_ ways, 
 something a lot of people would have expected and also has been known for a long time.
