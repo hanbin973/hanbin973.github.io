@@ -62,5 +62,5 @@ Initializing to $1$ at the beginning of reverse mode AD amounts to applying $f_1
 
 So it turns out that forward and reverse mode ADs are the same computation evaluated in _dual_ ways, 
 something a lot of people would have expected and also has been known for a long time.
-An exercise I leave it to the readers that can be helpful is writing the points on which the pushforward and pullback maps are evaluated.
+An exercise I leave it to the readers that can be helpful is writing the points at which the pushforward and pullback maps are evaluated.
 This clarifies why reverse mode evaluation initially requires the forward pass.
